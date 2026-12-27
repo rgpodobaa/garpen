@@ -75,7 +75,7 @@ export function PlanPage({
   };
 
   return (
-    <div className="min-h-dvh bg-slate-50 pb-28 dark:bg-[#0B1117]">
+    <div className="min-h-dvh bg-slate-50 pb-32 dark:bg-[#0B1117]">
       <Header onBack={onBack} backLabel="Planes" />
 
       <main className="mx-auto max-w-lg px-4 pt-4">
@@ -204,7 +204,7 @@ export function PlanPage({
 
       {/* Thumb-zone CTA for adding expenses */}
       {tab !== 'settlement' && (
-        <div className="safe-bottom pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-4 pb-4">
+        <div className="safe-bottom-fab pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center bg-gradient-to-t from-slate-50 via-slate-50/90 to-transparent px-4 pt-4 dark:from-[#0B1117] dark:via-[#0B1117]/90">
           <button
             type="button"
             onClick={openNewExpense}

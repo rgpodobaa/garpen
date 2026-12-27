@@ -15,7 +15,10 @@ export function Toast({ toast }: ToastProps) {
   if (!toast) return null;
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-24 z-50 flex justify-center px-4">
+    <div
+      style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 6rem)' }}
+      className="pointer-events-none fixed inset-x-0 z-50 flex justify-center px-4"
+    >
       <div
         role="status"
         aria-live="polite"
