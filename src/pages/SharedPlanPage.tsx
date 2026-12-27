@@ -94,7 +94,7 @@ export function SharedPlanPage({
     : null;
 
   return (
-    <div className="min-h-dvh bg-slate-50 pb-12 dark:bg-[#0B1117]">
+    <div className="safe-bottom min-h-dvh bg-slate-50 pb-12 dark:bg-[#0B1117]">
       <Header
         onBack={isPreview ? onExitPreview : onGoHome}
         backLabel={isPreview ? 'Editar' : 'Garpen'}

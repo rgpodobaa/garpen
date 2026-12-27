@@ -16,11 +16,23 @@
 
   body {
     overscroll-behavior-y: none;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    touch-action: manipulation;
   }
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
 }
 
 .safe-bottom {

@@ -356,7 +356,7 @@ export function ExpenseFormModal({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="Ej: Cancha, Cena, Hielo..."
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-900 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-emerald-500 focus:bg-white dark:border-slate-700 dark:bg-slate-800/70 dark:text-white dark:focus:bg-slate-800"
+                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-base font-semibold text-slate-900 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-emerald-500 focus:bg-white sm:text-sm dark:border-slate-700 dark:bg-slate-800/70 dark:text-white dark:focus:bg-slate-800"
               />
             </div>
 
@@ -380,7 +380,7 @@ export function ExpenseFormModal({
                           setSinglePayerId(e.target.value);
                           setError(null);
                         }}
-                        className="h-11 w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 pl-4 pr-9 text-sm font-bold text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white dark:border-slate-700 dark:bg-slate-800/70 dark:text-white"
+                        className="h-11 w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 pl-4 pr-9 text-base font-bold text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white sm:text-sm dark:border-slate-700 dark:bg-slate-800/70 dark:text-white"
                       >
                         {plan.participants.map((p) => (
                           <option key={p.id} value={p.id}>
@@ -439,7 +439,7 @@ export function ExpenseFormModal({
                             setError(null);
                           }}
                           placeholder="0"
-                          className="tabular-nums w-full rounded-xl border border-slate-200 bg-white py-2 pl-8 pr-3 text-right text-sm font-bold text-slate-900 outline-none focus:border-emerald-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                          className="tabular-nums w-full rounded-xl border border-slate-200 bg-white py-2 pl-8 pr-3 text-right text-base font-bold text-slate-900 outline-none focus:border-emerald-500 sm:text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-white"
                         />
                       </div>
                     </div>
@@ -615,7 +615,7 @@ export function ExpenseFormModal({
                             setError(null);
                           }}
                           placeholder="0"
-                          className="tabular-nums w-full rounded-xl border border-slate-200 bg-white py-2 pl-8 pr-3 text-right text-sm font-bold text-slate-900 outline-none focus:border-emerald-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                          className="tabular-nums w-full rounded-xl border border-slate-200 bg-white py-2 pl-8 pr-3 text-right text-base font-bold text-slate-900 outline-none focus:border-emerald-500 sm:text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-white"
                         />
                       </div>
                     </div>

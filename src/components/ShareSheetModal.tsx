@@ -41,10 +41,7 @@ export function ShareSheetModal({
     if (ok) onNotify('Resumen copiado para WhatsApp');
   };
 
-  const handleOpenWhatsApp = () => {
-    const waUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
-    window.open(waUrl, '_blank', 'noopener,noreferrer');
-  };
+  const waUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
 
   return (
     <div
@@ -98,14 +95,15 @@ export function ShareSheetModal({
         </div>
 
         <div className="safe-bottom space-y-2 border-t border-slate-100 bg-white px-5 pt-3 dark:border-slate-800 dark:bg-slate-900">
-          <button
-            type="button"
-            onClick={handleOpenWhatsApp}
+          <a
+            href={waUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex h-13 w-full items-center justify-center gap-2 rounded-2xl bg-emerald-600 text-base font-extrabold text-white shadow-lg shadow-emerald-600/25 transition hover:bg-emerald-500 active:scale-[0.98]"
           >
             <ExternalLink className="h-4.5 w-4.5" />
             Abrir en WhatsApp
-          </button>
+          </a>
 
           <button
             type="button"

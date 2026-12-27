@@ -109,6 +109,10 @@ export function applyThemeToDocument(theme: ThemePreference): void {
     window.matchMedia('(prefers-color-scheme: dark)').matches;
   const isDark = theme === 'dark' || (theme === 'system' && prefersDark);
   document.documentElement.classList.toggle('dark', isDark);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    meta.setAttribute('content', isDark ? '#0B1117' : '#f8fafc');
+  }
 }
 
 const initialPlans = planRepository.loadPlans();

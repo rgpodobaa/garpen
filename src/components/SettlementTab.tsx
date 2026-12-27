@@ -121,7 +121,7 @@ export function SettlementTab({
                             }}
                             placeholder="Alias, CBU o CVU"
                             autoFocus
-                            className="min-w-0 flex-1 rounded-xl border border-emerald-400 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-900 outline-none dark:bg-slate-800 dark:text-white"
+                            className="min-w-0 flex-1 rounded-xl border border-emerald-400 bg-slate-50 px-3 py-1.5 text-base font-semibold text-slate-900 outline-none sm:text-xs dark:bg-slate-800 dark:text-white"
                           />
                           <button
                             type="button"
